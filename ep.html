@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBG Express Plus+</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        /**background: linear-gradient(135deg, #0f5132 0%, #f8f9fa 50%, #dc3545 100%);**/
+        color: #333;
+        text-align: center;
+        padding: 40px 20px;
+        min-height: 100vh;
+        background-image: url("bg.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        margin-bottom: 40px;
+        background: rgba(255,255,255,0.9);
+        padding: 20px 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    header img {
+        width: 90px;
+        padding: 5px;
+        border-radius: 15px;
+        /**background: linear-gradient(135deg, #198754, #dc3545);**/
+    }
+
+    header h1 {
+        font-size: 2.3rem;
+        color: black;
+    }
+
+    header p {
+        font-size: 1rem;
+        color: #6c757d;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 30px;
+        max-width: 1300px;
+        margin: auto;
+    }
+
+    .card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+        overflow: hidden;
+        transition: all 0.3s ease;
+        position: relative;
+        max-width: 450px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        height: 100%;  
+    }
+
+    .card:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+
+    .card img {
+        width: 100%;
+        height: 380px;           /* fixed same height */
+        object-fit: center;     /* zoom-out effect */
+        background: #fff;
+        border-bottom: 8px solid #198754;
+    }
+
+    .card h2 {
+        margin: 20px 0 10px;
+        font-size: 1.4rem;
+        color: #198754;
+    }
+
+    .card h2 span {
+        color: #dc3545;
+    }
+
+    .card p {
+        padding: 0 20px 25px;
+        font-size: 1rem;
+        color: #555;
+        line-height: 1.5;
+        flex-grow: 1;
+    }
+
+    body::before {
+        content: "";
+        position: fixed;
+        top: -150px;
+        right: -150px;
+        width: 350px;
+        height: 350px;
+        border: 25px solid rgba(25,135,84,0.1);
+        border-radius: 50%;
+        z-index: -1;
+    }
+
+    body::after {
+        content: "";
+        position: fixed;
+        bottom: -150px;
+        left: -150px;
+        width: 350px;
+        height: 350px;
+        border: 25px solid rgba(220,53,69,0.1);
+        border-radius: 50%;
+        z-index: -1;
+    }
+    .circle-logo {
+    border-radius: 50%;
+     border: 4px solid #000;
+    }
+
+
+
+</style>
+</head>
+<body>
+
+<header>
+    <a href="rbg.html">
+        <img src="logo.jpg" class="circle-logo">
+    </a>
+    <div>
+        <h1>RBG Express Plus+</h1>
+        <p>Select a section to learn more about the franchise</p>
+    </div>
+</header>
+
+<div class="gallery">
+
+    <div class="card">
+        <img src="epp.jpg" alt="Full Store Model">
+        <h2>Express Plus+ <span>MODEL</span></h2>
+        <p>390K Franchise Fee only.Complete and operational kiosk/food court/inline store.With possible dine in provision ranging from 25 sqm to 40 sqm.Palabok, Halo-Halo and Bibingmamon.Starting Capital: 1.8 million and up.Complete package which includes equipment, appliances and compelling marketing materials.Opening support, training, logistical support and site assessment.Use of tradename, trademark, wordmark, operational system and logo.</p>
+    </div>
+
+    <div class="card">
+        <img src="razon.jpg" alt="Junior Model">
+        <h2>Who is Razon`s? <span>How and where did it start?</span></h2>
+        <p>Razon’s started in 1972 in a small town of Guagua in Pampanga. It started from the ideas of the three spinster sisters named Severina, Elena, and Virginia. Originally, their Halo-Halo and Palabok was only for the consumption of the large Razon family. But because of its delicious and unique flavors, it became a popular snack area in the province and became well-known nationwide. In 1997, the three spinster sisters allowed the 2nd generation of their family (nephew and nieces) to expand the business. A 2nd branch was opened in San Fernando, Pampanga by Teresita and Jesus Razon.</p>
+    </div>
+
+    <div class="card">
+        <img src="glen.jpg" alt="Express Plus Model">
+        <h2>Who is <span>Glenn Razon Carreon?</span></h2>
+        <p>Glenn Razon Carreon is the CEO and President of RBG, born in Guagua, Pampanga. Started RBG Restaurant on October 10, 2003 in LC Building, Tarlac City, Tarlac at the age of 23. Nominee, EV Entrepreneur of the Year 2024. Director, PCCI - Tarlac / Philippine Chamber of Commerce & Industry. San Beda College 2001 & MBA Regis - AGSB in 2012. By 2025, RBG has opened a total of 46 outlets nationwide. Founder, Young Entrepreneur of Tarlac (YET) & Youth Discipline For Christ (YDC). President, BNI - GRiT Chapter - LT7. Life Coach - LEAP Transformational Program & TAP / The Awareness Program.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
